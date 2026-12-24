@@ -54,28 +54,7 @@ My focus is on building reliable APIs, relational database systems, asynchronous
 
 No frontend framework, backend server, database, npm packages or build process is required to run the portfolio itself. Technologies used in the featured projects are described separately in their case studies.
 
-## Repository Structure
 
-```text
-Portfolio/
-├── index.html             # Main portfolio page
-├── case-studies.html      # Standalone engineering case studies
-├── styles.css             # Layout, typography and responsive styles
-├── script.js              # Navigation, filters, dialogs and contact form
-├── assets/
-│   ├── fonts/             # Local fonts and SIL OFL notices
-│   ├── hero-portrait.png
-│   ├── portfolio-social-card.png
-│   ├── lucky-exotica-calendar.webp
-│   ├── Srishanth_Gunday_Resume.pdf
-│   └── ...                # Certificates and favicon
-├── Images/                # Existing image assets
-├── Files/                 # Existing document assets
-├── robots.txt             # Search crawler instructions
-├── sitemap.xml            # Sitemap
-├── CNAME                  # Custom domain configuration
-└── README.md
-```
 
 ## Getting Started
 
@@ -116,31 +95,6 @@ To add a featured project, create an `article.project-card` with a unique projec
 
 When updating CSS or JavaScript, keep the asset version query strings in all relevant HTML files consistent. Keep resume links pointing to the existing PDF filename and test them after replacing the file.
 
-## Deployment
-
-The site is designed for static hosting and uses the custom domain `srishanth-porfolio.tech`.
-
-1. Review changes on a separate branch before merging.
-2. In GitHub Pages settings, select the approved production branch and the root (`/`) directory as the publishing source.
-3. Preserve the existing `CNAME` file and custom domain configuration.
-4. Verify HTTPS, canonical URLs, the sitemap and public asset links after deployment.
-
-No build command is required.
-
-## Verification Checklist
-
-Before publishing changes, verify:
-
-- [ ] Desktop, tablet and mobile layouts.
-- [ ] Navigation, project filters and case-study dialogs.
-- [ ] Standalone case-study links and keyboard navigation.
-- [ ] Resume and certificate links.
-- [ ] External project and social links.
-- [ ] Contact form validation and email-draft behavior.
-- [ ] Browser console and missing assets.
-- [ ] SEO metadata, sitemap and HTTPS.
-
-Project metrics shown in the portfolio should be supported by the relevant project documentation. Local tests and simulated workloads must not be presented as production traffic.
 
 ## Contact
 
